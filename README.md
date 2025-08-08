@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # My Power BI Dashboard Portfolio 📊
 
 Data Nerds! This repository is a collection of Power BI dashboards I've developed. It tracks my journey in using Power BI, from foundational reports to more advanced interactive analyses, all aimed at turning data into clear, actionable insights.
@@ -59,3 +60,7 @@ Version 2.0 of the Data Jobs Dashboard streamlines the analysis into a highly fo
 ## About This Portfolio
 
 Each dashboard linked above has its own detailed `README.md` file within its respective project folder. These offer deeper insights into the project objectives, data sources, specific Power BI techniques employed, and a closer look at the dashboard build.
+=======
+# Power-BI-Dashboards
+Dashboards created in Power BI using different real world data sets
+>>>>>>> db1b98e4643f8903bb9b51724927edf428431c63
